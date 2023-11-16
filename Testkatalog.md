@@ -38,3 +38,11 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ############################
 
+-Suche: Personnenname: Sebastianus <Sebastianus 2>
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+#############################
+
+
+
