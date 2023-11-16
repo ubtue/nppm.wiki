@@ -9,3 +9,6 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 - Suche: NeG-ID: B 14
 - Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
+###########################
+-Suche: Belegform: Seniauchus
+-Ausgabe: Belegform
