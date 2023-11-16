@@ -14,19 +14,20 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 ###########################
 
 -Suche: Belegform: Seniauchus
--Ausgabe: Belegform
+- Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
 ###########################
 
 -Suche: Kontext: infamabat autem haec suspicio Latinum domesticorum comitem et Agilonem tribunum stabuli atque Scudilonem Scutariorum rectorem,  qui tunc ut dextris suis gestantes rem publicam colebantur.
--Ausgabe: Belegform
+
+- Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
 ###########################
 
 -Suche: Namenlemma: Adam (oben) , Rimibrübiz (unten)
--Ausgabe: Belegform
+- Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
 ###########################
