@@ -31,3 +31,10 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 - Gruppierung: -
 
 ###########################
+
+-Suche: MGh-Lemma: sebastiānus
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+############################
+
