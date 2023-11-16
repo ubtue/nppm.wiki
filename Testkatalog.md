@@ -44,5 +44,14 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 #############################
 
+-Suche: Geschlecht: m
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+#############################
+
+
+
+
 
 
