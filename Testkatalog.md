@@ -56,6 +56,12 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ###########################
 
+- Suche:( Amt / Weihe (Person): imperator
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
 
 
 
