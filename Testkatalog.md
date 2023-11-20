@@ -62,6 +62,12 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ###########################
 
+- Suche:Stand (Person): centurio
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
 
 
 
