@@ -56,19 +56,19 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ###########################
 
-- Suche:( Amt / Weihe (Person): imperator
+- Suche:( Amt / Weihe (Person): centurio
 - Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
 ###########################
 
-- Suche:Ethnie (Person): centurio
+- Suche:Stand(Person): nobilis
 - Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
 ###########################
 
-- Suche:Stand (Person): Bretone
+- Suche:St: Ethnie (Person) Bretone
 - Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
@@ -79,6 +79,31 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 - Gruppierung: -
 
 ###########################
+
+- Suche: Ethnie (Einzelbeleg): Jude
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
+- Suche: Quelle: 0700(c.) Gottfried für St. Gallen
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
+- Suche: Quellengattung: Brief
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
+- Suche: Datierung der Quelle: 833, 830-860, 9Jh1-9Jh2
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
 
 
 
