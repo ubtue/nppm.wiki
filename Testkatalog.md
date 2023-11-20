@@ -62,7 +62,19 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ###########################
 
-- Suche:Stand (Person): centurio
+- Suche:Ethnie (Person): centurio
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
+- Suche:Stand (Person): Bretone
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
+- Suche: Amt / Weihe (Einzelbeleg): actor
 - Ausgabe:  Zum Einzelbeleg: Belegform
 - Gruppierung: -
 
