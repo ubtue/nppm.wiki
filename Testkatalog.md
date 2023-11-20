@@ -19,6 +19,14 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ###########################
 
+- Suche:Zeitraum der Personennennung: 750 und 403-408 und auch 8Jh1-8Jh2
+- Ausgabe:  Zum Einzelbeleg: Belegform
+- Gruppierung: -
+
+###########################
+
+###########################
+
 -Suche: Kontext: infamabat autem haec suspicio Latinum domesticorum comitem et Agilonem tribunum stabuli atque Scudilonem Scutariorum rectorem,  qui tunc ut dextris suis gestantes rem publicam colebantur.
 
 - Ausgabe:  Zum Einzelbeleg: Belegform
