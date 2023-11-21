@@ -104,6 +104,22 @@ Test Cases für neue Versionen, wird noch genauer beschrieben
 
 ###########################
 
+TEST GRUPPIERUNTG:
+##################
+
+- Suche: Geschlecht: f
+- Ausgabe:  Namenlemma, MGH-Lemma, (Standardname), Ämter und Weihegrade der Person, Belegform
+- Gruppierung:  Ethnie Person
+
+###########################
+
+- Suche: Neg-ID: B 14
+- Ausgabe:  Belegform
+- Gruppierung: Amt/Weihe Person
+
+###########################
+
+
 
 
 
