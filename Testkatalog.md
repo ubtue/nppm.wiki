@@ -119,6 +119,25 @@ TEST GRUPPIERUNTG:
 
 ###########################
 
+- Suche: Belegform: Carolus
+- Ausgabe:  Zum Namen: Namenlemma, Zur Person: Standardname, Zum Einzelbeleg: Belegform
+- Gruppierung: Amt/Weihe Person
+
+###########################
+
+- Suche: Belegform: Carolus
+- Ausgabe:  Zum Namen: Namenlemma, Zur Person: Standardname, Zum Einzelbeleg: Belegform
+- Gruppierung: Varianten
+
+###########################
+
+- Suche: Belegform: Carolus
+- Ausgabe:  Zum Namen: Namenlemma, Zur Person: Standardname, Zum Einzelbeleg: Belegform
+- Gruppierung: Belege
+
+###########################
+
+
 
 
 
