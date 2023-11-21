@@ -138,6 +138,19 @@ TEST GRUPPIERUNTG:
 ###########################
 
 
+    Suche: Belegform: Carolus
+    Ausgabe: Zum Namen: Namenlemma, Zur Person: Standardname, Zum Einzelbeleg: Belegform
+    Gruppierung: Datierung Einzelbeleg
+
+###########################
+
+Suche: Belegform: Carolus
+    Ausgabe: Namenlemma, MGH-Lemma, Standardname, Ämter und Weihegrade der Person - inklusive Zeitraum, Belegstelle(Quelle, Edition, Kapitel, Seite
+    Gruppierung: Datierung Quelle
+
+###########################
+
+
 
 
 
