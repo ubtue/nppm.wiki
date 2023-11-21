@@ -150,6 +150,26 @@ Suche: Belegform: Carolus
 
 ###########################
 
+Suche: Zeitraum der Personennennung: 8Jh1-8Jh2
+    Ausgabe: Namenlemma, MGH-Lemma, Standardname, Stand, Belegform
+    Gruppierung: Erstglied
+
+###########################
+
+Suche: Amt / Weihe(Einzelbeleg): legatus
+    Ausgabe: Namenlemma, MGH-Lemma, Standardname, Stand, Belegform, Datierung
+    Gruppierung: Ethnie Person
+
+###########################
+
+Suche: Ethnie (Person): Römer
+    Ausgabe: Namenlemma, MGH-Lemma, Standardname, Ämter und Weihegrade der Person inklusiv Zeitraum, Stand,  Datierung, Ethnie, Geschlecht,Belegform, Datierung, lebend/verstorben
+    Gruppierung: Geschlecht
+
+###########################
+
+
+
 
 
 
