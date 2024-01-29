@@ -10,6 +10,20 @@ Tomcat does not cleanup old files, but logrotate does. There is a configuration 
 
 ## Necessary changes
 ### Part 1: Prevent tomcat9 from writing dates into filenames
-(coming soon)
+Go to `/etc/tomcat9/server.xml`
+
+Replace default values:
+`<Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"`
+`prefix="localhost_access_log" suffix=".txt"`
+`pattern="%h %l %u %t &quot;%r&quot; %s %b" />`
+
+By this:
+`<Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"`
+       `pattern="combined" rotatable="false"`
+       `prefix="access_log" />`
+
 ### Part 2: Use logrotate to manage all kinds of files
-(coming soon)
+In `/etc/logrotate.d/tomcat9`:
+
+
+Note: These settings are still experimental and will be rolled out on the servers as soon as they are tested on our development machines.
