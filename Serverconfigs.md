@@ -24,6 +24,7 @@ By this:
 
 ### Part 2: Use logrotate to manage all kinds of files
 In `/etc/logrotate.d/tomcat9`:
-
+Add the new filename schema to the first line:
+`/var/log/tomcat9/catalina.out {` => `/var/log/tomcat9/catalina.out /var/log/tomcat9/access_log {`
 
 Note: These settings are still experimental and will be rolled out on the servers as soon as they are tested on our development machines.
